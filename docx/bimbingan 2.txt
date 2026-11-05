@@ -1,0 +1,12 @@
+attention juga dibuat jenis apa disini mengikuti penelitian kourti kita pakai encoder decoder klasik
+
+konteks
+masalah
+apa penelitian terdahulu
+keterbatasan
+
+baru gap
+
+6.	Model LSTM dan LSTM-Attention masing-masing dilatih dan diuji sebanyak 2 kali dengan pengaturan awal acak yang berbeda, lalu hasilnya dilaporkan sebagai rata-rata dan simpangan. ARIMA cukup dijalankan sekali karena hasilnya selalu sama pada data yang sama.
+
+penyelarasan latar belakang sambil mengerjakan bab 2
