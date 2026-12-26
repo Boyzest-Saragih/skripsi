@@ -1,0 +1,23 @@
+# Large datasets & model artifacts
+*.parquet
+*.csv
+*.pt
+*.pth
+*.h5
+*.keras
+*.pkl
+*.joblib
+
+# Python & testing caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Temporary Office lock files & env secrets
+~$*.docx
+.env
+.env.*
